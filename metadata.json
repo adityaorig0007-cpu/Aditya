@@ -1,0 +1,5 @@
+{
+  "name": "Intelliplan",
+  "description": "An application for teachers to manage student assignments and grades, and for students to view their progress and use Intelliplan's AI-powered resources.",
+  "requestFramePermissions": []
+}
