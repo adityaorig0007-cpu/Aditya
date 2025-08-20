@@ -1,0 +1,23 @@
+{
+  "name": "Intelliplan",
+  "short_name": "Intelliplan",
+  "description": "An application for teachers to manage student assignments and grades, and for students to view their progress and use Intelliplan's AI-powered resources.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/vite.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
